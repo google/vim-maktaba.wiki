@@ -1,1 +1,1 @@
-Welcome to the maktaba wiki!
+See [[Plugins Using Maktaba]].
