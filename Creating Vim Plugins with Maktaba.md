@@ -36,7 +36,7 @@ A maktaba plugin is a directory of vim files with basically the same file struct
     <i>morestuff.vroom</i>
   <i>ftplugin/</i>
   <i>syntax/</i>
-…
+  <i>…</i>
 </pre>
 
 Each file under `myplugin/plugin/` and `myplugin/instant/` should contain this boilerplate verbatim at the top:
