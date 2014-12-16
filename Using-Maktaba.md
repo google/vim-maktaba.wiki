@@ -7,7 +7,6 @@
 * [Commands, Autocmds, and Mappings](#commands_autocmds_and_mappings)  
 * [Tests](#tests)  
 * [Documentation](#documentation)
-* [Plugins Using Maktaba](#plugins_using_maktaba)  
 
 <a name="the_basics"/>
 ## The Basics
@@ -183,7 +182,3 @@ and creates high-quality vim help files.
 All flags, public functions, commands, and autocmds should have vimdoc comments so they’re included in the generated help files.
 
 See the [Vimdoc documentation](https://github.com/google/vimdoc/blob/master/README.md) for more information.
-
-<a name="plugins_using_maktaba"/>
-## Plugins Using Maktaba
-See [[Plugins Using Maktaba]].
