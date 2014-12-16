@@ -155,9 +155,9 @@ augroup END
 let s:prefix = s:plugin.MapPrefix('m')
 execute 'nnoremap <unique> <silent>' s:prefix . 's' :DoSomething<CR>
 ```
-Maktaba provides a special dict flag for each plugin called `do`, which the user can configure to selectively disable features. For example, a user who doesn’t like the default autocmds could configure your plugin with
+Maktaba provides a special dict flag for each plugin called `plugin`, which the user can configure to selectively disable features. For example, a user who doesn’t like the default autocmds could configure your plugin with
 ```viml
-Glaive myplugin !do[autocmds]
+Glaive myplugin !plugin[autocmds]
 ```
 and then the `maktaba#plugin#Enter` boilerplate would prevent the autocmds from being loaded at all.
 
