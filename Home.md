@@ -1,1 +1,1 @@
-See [[Plugins Using Maktaba]].
+See [[Creating Vim Plugins with Maktaba]] or [[Plugins Using Maktaba]].
