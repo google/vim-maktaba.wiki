@@ -167,7 +167,7 @@ and then the `maktaba#plugin#Enter` boilerplate would prevent the autocmds from 
 Plugins can be tested using the [Vroom](https://github.com/google/vroom) testing
 system. Vroom tests are part executable test, part walkthrough-style documentation. Vroom is not part of maktaba, but all maktaba plugins should define at least a basic test that loads the plugin, so that you have an automated way to detect initialization errors:
 ```viml
-:call maktaba#GetOrInstall('myplugin')
+:call maktaba#plugin#GetOrInstall('myplugin')
 ```
 
 <a name="documentation"/>
