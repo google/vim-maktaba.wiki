@@ -58,14 +58,14 @@ call maktaba#plugin#GetOrInstall('myplugin')
 
 That’s basically all that’s required of a maktaba plugin.  Existing plugins can be converted to maktaba plugins simply by ensuring the files are laid out in the right structure and that the `plugin/` files contains the boilerplate above.
 
-The rest is about making use of the full power of maktaba (especially [Glaive](https://github.com/google/vim-glaive)) and adhering to some [style guidelines](http://google-styleguide.googlecode.com/svn/trunk/vimscriptguide.xml) to avoid common vimscript pitfalls.
+The rest is about making use of the full power of maktaba (especially [Glaive](https://github.com/google/vim-glaive)) and adhering to some [style guidelines](https://google.github.io/styleguide/vimscriptguide.xml) to avoid common vimscript pitfalls.
 
 <a name="points_of_style"/>
 ## Points of Style
 
 Vimscript is just full of gotchas. Will your plugin still work properly if users set `ignorecase` or `nomagic`? Will it confuse users by overriding their commands and mappings, or crash if vim sources your file twice? Can users disable features that annoy them without uninstalling your whole plugin?
 
-Making full use of the maktaba framework helps avoid several mistakes. You should also familiarize yourself with the [Vimscript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/vimscriptguide.xml) and the [Full Vimscript Guide](http://google-styleguide.googlecode.com/svn/trunk/vimscriptfull.xml) to avoid many other common pitfalls. Another great resource is Steve Losh’s book [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/), which is available for free online.
+Making full use of the maktaba framework helps avoid several mistakes. You should also familiarize yourself with the [Vimscript Style Guide](https://google.github.io/styleguide/vimscriptguide.xml) and the [Full Vimscript Guide](https://google.github.io/styleguide/vimscriptfull.xml) to avoid many other common pitfalls. Another great resource is Steve Losh’s book [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/), which is available for free online.
 
 <a name="plugin_metadata"/>
 ## Plugin Metadata
