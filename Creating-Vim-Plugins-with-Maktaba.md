@@ -9,7 +9,9 @@
 * [Documentation](#documentation)
 
 <a name="the_basics"/>
+
 ## The Basics
+
 A maktaba plugin is a directory of vim files with basically the same file structure as any vim plugin:
 
 <pre>
@@ -61,6 +63,7 @@ That’s basically all that’s required of a maktaba plugin.  Existing plugins 
 The rest is about making use of the full power of maktaba (especially [Glaive](https://github.com/google/vim-glaive)) and adhering to some [style guidelines](https://google.github.io/styleguide/vimscriptguide.xml) to avoid common vimscript pitfalls.
 
 <a name="points_of_style"/>
+
 ## Points of Style
 
 Vimscript is just full of gotchas. Will your plugin still work properly if users set `ignorecase` or `nomagic`? Will it confuse users by overriding their commands and mappings, or crash if vim sources your file twice? Can users disable features that annoy them without uninstalling your whole plugin?
@@ -84,6 +87,7 @@ This allows plugin managers to satisfy plugin dependencies, and helps maktaba to
 See the **VAM-addon-info** section in the [VAM documentation](https://github.com/MarcWeber/vim-addon-manager/blob/master/doc/vim-addon-manager-additional-documentation.txt) for more information on the `addon-info.json` spec.
 
 <a name="plugin_files"/>
+
 ## Plugin Files
 
 Maktaba has some special conventions for files under `plugin/`, but there’s nothing fundamentally different about them and any old file under `plugin/` should continue to work as expected.
@@ -98,6 +102,7 @@ endif
 A few filenames are special and maktaba will explicitly source them in some cases if vim hasn’t automatically sourced them yet.
 
 <a name="configuration_with_glaive"/>
+
 ## Configuration with Glaive
 
 Maktaba integrates with a system for powerful user configuration called [Glaive](https://github.com/google/vim-glaive). Generally, maktaba plugins should avoid relying on global variables for configuration, and instead manage their configuration as Glaive flags.
@@ -132,6 +137,7 @@ A flag value can be a number, string, list, or dict. See the [Glaive documentati
 **NOTE**: `instant/flags.vim` will be automatically sourced when you first try to read a flag value for your plugin, so in general you can use flags from autoload, autocmd, and other special contexts without worrying about whether they’re defined yet.
 
 <a name="commands_autocmds_and_mappings"/>
+
 ## Commands, Autocmds, and Mappings
 
 Maktaba plugins should define any commands, autocmds, and mappings in their respective `plugin/` file.
@@ -162,6 +168,7 @@ Glaive myplugin !plugin[autocmds]
 and then the `maktaba#plugin#Enter` boilerplate would prevent the autocmds from being loaded at all.
 
 <a name="tests"/>
+
 ## Tests
 
 Plugins can be tested using the [Vroom](https://github.com/google/vroom) testing
@@ -171,6 +178,7 @@ system. Vroom tests are part executable test, part walkthrough-style documentati
 ```
 
 <a name="documentation"/>
+
 ## Documentation
 
 All maktaba plugins should include some help files under the `doc/` directory, typically at `doc/myplugin.txt`. These files can be generated using [Vimdoc](https://github.com/google/vimdoc), which scans your plugins for doc comments starting with the vimdoc leader:
